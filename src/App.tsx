@@ -80,7 +80,6 @@ function App() {
               <img src="/princewill-ejiogu.jpg" alt="Princewill Ejiogu" width="900" height="1200" fetchPriority="high" />
             </div>
             <div className="portrait-caption">
-              <span>Based in the UK</span>
               <span>Available remotely</span>
             </div>
           </div>
