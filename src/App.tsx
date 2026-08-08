@@ -66,7 +66,12 @@ function App() {
               I’m <strong>Princewill Ejiogu</strong>, an executive operations partner who uses AI to help leaders research faster, communicate clearly, organise priorities and move work from request to completion—without giving up human judgement.
             </p>
             <div className="hero-actions">
-              <a className="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
+              <a className="button button-primary" href="#work">
+                Explore selected work
+                <svg className="button-arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none">
+                  <path d="M3.25 3.25 12.75 12.75M5.25 12.75h7.5v-7.5" />
+                </svg>
+              </a>
               <a className="text-link" href="mailto:rextechng@gmail.com">rextechng@gmail.com</a>
             </div>
             <ul className="hero-signals" aria-label="Core strengths">
