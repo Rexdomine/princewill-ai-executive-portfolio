@@ -80,6 +80,7 @@ function App() {
               <img src="/princewill-ejiogu.jpg" alt="Princewill Ejiogu" width="900" height="1200" fetchPriority="high" />
             </div>
             <div className="portrait-caption">
+              <span className="availability-dot" aria-hidden="true" />
               <span>Available remotely</span>
             </div>
           </div>
