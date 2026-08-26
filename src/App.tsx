@@ -29,6 +29,8 @@ const agentPlatforms = [
     label: 'Agent deployment · local execution · tool integrations',
     description:
       'Hands-on experience deploying and operating agent workflows with OpenClaw, using it as part of a practical AI toolchain for execution, integrations and task automation.',
+    link: 'https://github.com/dnakov/openclaw',
+    cta: 'View platform',
   },
   {
     name: 'Hermes Agent',
@@ -37,7 +39,48 @@ const agentPlatforms = [
     label: 'Persistent skills · messaging surfaces · autonomous workflows',
     description:
       'Extensive experience using Hermes Agent to coordinate tools, browser work, memory, automation, multi-step execution and controlled delivery across real projects.',
+    link: 'https://hermes-agent.nousresearch.com/',
+    cta: 'View platform',
   },
+];
+
+const additionalExperience = [
+  {
+    name: 'Codex',
+    logo: '/logos/codex-badge.svg',
+    logoAlt: 'Codex badge',
+    note: 'AI coding workflows and implementation acceleration',
+    link: 'https://openai.com/codex/',
+  },
+  {
+    name: 'Claude Code',
+    logo: '/logos/claude-code-badge.svg',
+    logoAlt: 'Claude Code badge',
+    note: 'Structured execution, review support and debugging',
+    link: 'https://www.anthropic.com/claude-code',
+  },
+  {
+    name: 'Cursor',
+    logo: '/logos/cursor-badge.svg',
+    logoAlt: 'Cursor badge',
+    note: 'Fast iteration across product, frontend and backend changes',
+    link: 'https://www.cursor.com/',
+  },
+  {
+    name: 'Model Context Protocol',
+    logo: '/logos/mcp-badge.svg',
+    logoAlt: 'Model Context Protocol badge',
+    note: 'Tool connectivity and dependable context-sharing across systems',
+    link: 'https://modelcontextprotocol.io/',
+  },
+];
+
+const deliveryExperience = [
+  'REST APIs',
+  'Webhooks',
+  'Databases',
+  'Staging validation',
+  'Release preparation',
 ];
 
 const caseStudies = [
@@ -214,7 +257,7 @@ function App() {
           </div>
           <div className="platform-grid">
             {agentPlatforms.map((platform) => (
-              <article className="platform-card" key={platform.name}>
+              <a className="platform-card" key={platform.name} href={platform.link} target="_blank" rel="noreferrer">
                 <div className="platform-brand">
                   <img src={platform.logo} alt={platform.logoAlt} />
                   <div>
@@ -223,13 +266,49 @@ function App() {
                   </div>
                 </div>
                 <p className="platform-description">{platform.description}</p>
-              </article>
+                <span className="platform-cta">
+                  {platform.cta}
+                  <svg aria-hidden="true" viewBox="0 0 16 16" fill="none">
+                    <path d="M4 12L12 4M6 4h6v6" />
+                  </svg>
+                </span>
+              </a>
             ))}
           </div>
-          <div className="tool-note">
-            <p>
-              Also experienced across Codex, Claude Code, Cursor, Model Context Protocol, REST APIs, webhooks, databases, staging validation and release preparation.
-            </p>
+          <div className="tool-note" aria-labelledby="tooling-title">
+            <div className="tool-note-heading">
+              <p className="eyebrow">Extended tooling experience</p>
+              <h3 id="tooling-title">The wider stack behind reliable delivery.</h3>
+              <p>
+                Beyond the core agent platforms, I also work fluently across the coding surfaces, protocols and release layers that keep AI-assisted execution practical.
+              </p>
+            </div>
+            <div className="experience-grid" aria-label="Additional tooling experience">
+              {additionalExperience.map((tool) => (
+                <a className="experience-card" key={tool.name} href={tool.link} target="_blank" rel="noreferrer">
+                  <div className="experience-brand">
+                    <img src={tool.logo} alt={tool.logoAlt} />
+                    <div>
+                      <p className="experience-name">{tool.name}</p>
+                      <p className="experience-copy">{tool.note}</p>
+                    </div>
+                  </div>
+                  <span className="experience-cta">
+                    Explore tool
+                    <svg aria-hidden="true" viewBox="0 0 16 16" fill="none">
+                      <path d="M4 12L12 4M6 4h6v6" />
+                    </svg>
+                  </span>
+                </a>
+              ))}
+            </div>
+            <div className="delivery-pill-row" aria-label="Delivery and integration experience">
+              {deliveryExperience.map((item) => (
+                <span className="delivery-pill" key={item}>
+                  {item}
+                </span>
+              ))}
+            </div>
           </div>
         </section>
 

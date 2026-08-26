@@ -114,7 +114,20 @@ h1 { max-width: 980px; margin: 0; font-size: clamp(4rem, 7vw, 7.6rem); line-heig
 
 .platform-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.75rem; }
 .platform-card {
-  min-height: 100%; padding: 2rem; border: 1px solid var(--line); background: linear-gradient(180deg, rgba(239,230,217,.42), rgba(244,239,230,.97));
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: 2rem;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(239,230,217,.42), rgba(244,239,230,.97));
+  text-decoration: none;
+  transition: transform .26s ease, border-color .26s ease, box-shadow .26s ease, background .26s ease;
+}
+.platform-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(85, 64, 50, .25);
+  box-shadow: 0 22px 42px rgba(67, 47, 35, .1);
+  background: linear-gradient(180deg, rgba(245,237,226,.68), rgba(250,245,238,.98));
 }
 .platform-brand { display: flex; align-items: center; gap: 1.15rem; }
 .platform-brand img {
@@ -124,11 +137,131 @@ h1 { max-width: 980px; margin: 0; font-size: clamp(4rem, 7vw, 7.6rem); line-heig
 .platform-name { margin: 0; font-family: var(--display); font-size: 2rem; color: var(--ink); line-height: 1; }
 .platform-label { margin: .35rem 0 0; color: #6d5d52; font-size: .74rem; line-height: 1.5; letter-spacing: .12em; text-transform: uppercase; }
 .platform-description { margin: 1.6rem 0 0; color: #4f433b; font-size: 1rem; line-height: 1.78; }
+.platform-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  margin-top: auto;
+  padding-top: 1.2rem;
+  color: var(--copper-dark);
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.platform-cta svg,
+.experience-cta svg {
+  width: 15px;
+  height: 15px;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 .tool-note {
   margin-top: 1.75rem; padding-top: 1.45rem; border-top: 1px solid var(--line);
   color: #5a4d44; font-size: .98rem; line-height: 1.75;
 }
 .tool-note p { margin: 0; }
+.tool-note-heading { max-width: 760px; }
+.tool-note-heading h3 {
+  margin: .6rem 0 .9rem;
+  font-family: var(--display);
+  font-size: clamp(2rem, 3.4vw, 3.3rem);
+  font-weight: 400;
+  letter-spacing: -.03em;
+  color: var(--ink);
+}
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.experience-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: 1rem 1.1rem;
+  border: 1px solid rgba(81, 64, 55, .14);
+  border-radius: 24px;
+  background: linear-gradient(180deg, rgba(255,255,255,.55), rgba(240,232,221,.78));
+  text-decoration: none;
+  transition: transform .24s ease, border-color .24s ease, box-shadow .24s ease;
+}
+.experience-card::after {
+  content: '';
+  position: absolute;
+  inset: auto -18% -60% auto;
+  width: 120px;
+  height: 120px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(178,129,86,.14), rgba(178,129,86,0));
+  pointer-events: none;
+}
+.experience-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(81, 64, 55, .24);
+  box-shadow: 0 18px 36px rgba(65, 45, 33, .08);
+}
+.experience-brand { display: flex; align-items: center; gap: .95rem; }
+.experience-brand img {
+  width: 58px;
+  height: 58px;
+  flex: 0 0 auto;
+  object-fit: contain;
+  border-radius: 16px;
+  background: rgba(255,255,255,.82);
+  border: 1px solid rgba(43,33,28,.08);
+  padding: .4rem;
+}
+.experience-name {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 1.45rem;
+  line-height: 1.05;
+  color: var(--ink);
+}
+.experience-copy {
+  margin-top: .38rem !important;
+  color: #66574d;
+  font-size: .92rem;
+  line-height: 1.6;
+}
+.experience-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  margin-top: auto;
+  padding-top: .95rem;
+  color: var(--copper-dark);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.delivery-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.3rem;
+}
+.delivery-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  padding: .7rem .95rem;
+  border: 1px solid rgba(81, 64, 55, .12);
+  border-radius: 999px;
+  background: rgba(255,255,255,.62);
+  color: #4e423a;
+  font-size: .84rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
 
 .case-list { border-top: 1px solid var(--ink); }
 .case { display: grid; grid-template-columns: .82fr 2.25fr; gap: 3rem; padding: 4rem 0; border-bottom: 1px solid var(--line); }
@@ -197,7 +330,7 @@ footer { display: flex; justify-content: space-between; gap: 1rem; padding: 2rem
   .section-heading .eyebrow { margin-top: 0; }
   .section-heading h2, .capability-intro h2, .contact h2 { font-size: clamp(3rem, 13vw, 4.5rem); }
   .section-heading > p:last-child { margin-top: 1.5rem; }
-  .role-grid, .principle-grid-four, .platform-grid, .capability-columns { grid-template-columns: 1fr; }
+  .role-grid, .principle-grid-four, .platform-grid, .capability-columns, .experience-grid { grid-template-columns: 1fr; }
   .role-card { min-height: auto; padding: 1.35rem 1.25rem; }
   .principle-grid article { min-height: auto; padding: 2rem 1.4rem; }
   .principle-grid h3 { margin-top: 3rem; }
@@ -205,6 +338,13 @@ footer { display: flex; justify-content: space-between; gap: 1rem; padding: 2rem
   .platform-brand img { width: 64px; height: 64px; }
   .platform-name { font-size: 1.7rem; }
   .platform-description { font-size: .98rem; }
+  .tool-note-heading h3 { font-size: 2.35rem; }
+  .experience-card { padding: .95rem 1rem; border-radius: 20px; }
+  .experience-brand { align-items: flex-start; }
+  .experience-brand img { width: 54px; height: 54px; }
+  .experience-name { font-size: 1.28rem; }
+  .delivery-pill-row { gap: .6rem; }
+  .delivery-pill { min-height: 38px; padding: .62rem .82rem; font-size: .76rem; }
   .case { grid-template-columns: 1fr; gap: 2rem; padding: 3rem 0; }
   .case-index { flex-direction: row; align-items: flex-start; }
   .case-index span { font-size: 2.2rem; }
