@@ -29,7 +29,7 @@ const agentPlatforms = [
     label: 'Agent deployment · local execution · tool integrations',
     description:
       'Hands-on experience deploying and operating agent workflows with OpenClaw, using it as part of a practical AI toolchain for execution, integrations and task automation.',
-    link: 'https://github.com/dnakov/openclaw',
+    link: 'https://openclaw.ai',
     cta: 'View platform',
   },
   {
@@ -147,6 +147,14 @@ const roleTargets = [
   'AI Integrations & Delivery Specialist',
 ];
 
+function GitHubIcon() {
+  return (
+    <svg className="button-icon" aria-hidden="true" viewBox="0 0 16 16" fill="currentColor">
+      <path d="M8 0C3.58 0 0 3.58 0 8a8.01 8.01 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.66 7.66 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+    </svg>
+  );
+}
+
 function App() {
   return (
     <>
@@ -179,6 +187,21 @@ function App() {
             <div className="hero-actions">
               <a className="button button-primary" href="#work">
                 Explore selected work
+                <svg className="button-arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none">
+                  <path d="M3.25 3.25 12.75 12.75M5.25 12.75h7.5v-7.5" />
+                </svg>
+              </a>
+              <a
+                className="button button-secondary"
+                href="https://github.com/rexdomine/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="View Princewill Ejiogu's GitHub profile"
+              >
+                <span className="button-icon-wrap" aria-hidden="true">
+                  <GitHubIcon />
+                </span>
+                View GitHub profile
                 <svg className="button-arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none">
                   <path d="M3.25 3.25 12.75 12.75M5.25 12.75h7.5v-7.5" />
                 </svg>
@@ -411,12 +434,29 @@ function App() {
         <section className="contact section-shell" id="contact" aria-labelledby="contact-title">
           <p className="eyebrow">Ready for the next build</p>
           <h2 id="contact-title">If you need someone who can use AI to build, automate, test and ship real work, let’s talk.</h2>
-          <a className="button button-light" href="mailto:rextechng@gmail.com">
-            Start a conversation
-            <svg className="button-arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none">
-              <path d="M3.25 3.25 12.75 12.75M5.25 12.75h7.5v-7.5" />
-            </svg>
-          </a>
+          <div className="contact-actions">
+            <a className="button button-light" href="mailto:rextechng@gmail.com">
+              Start a conversation
+              <svg className="button-arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none">
+                <path d="M3.25 3.25 12.75 12.75M5.25 12.75h7.5v-7.5" />
+              </svg>
+            </a>
+            <a
+              className="button button-outline-light"
+              href="https://github.com/rexdomine/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Open Princewill Ejiogu's GitHub profile"
+            >
+              <span className="button-icon-wrap" aria-hidden="true">
+                <GitHubIcon />
+              </span>
+              GitHub profile
+              <svg className="button-arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none">
+                <path d="M3.25 3.25 12.75 12.75M5.25 12.75h7.5v-7.5" />
+              </svg>
+            </a>
+          </div>
           <p className="contact-note">
             I keep the human checks in place, stay clear about ownership and treat release work with the care it needs.
           </p>
