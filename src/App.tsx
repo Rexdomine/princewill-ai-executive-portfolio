@@ -2,22 +2,22 @@ const capabilityPillars = [
   {
     number: '01',
     title: 'Build',
-    text: 'Turn product ideas and operational requirements into scoped features, working interfaces, backend flows and release-ready implementation.',
+    text: 'Turn product ideas and messy requirements into features people can actually use, from interface work to backend flow and release prep.',
   },
   {
     number: '02',
     title: 'Automate',
-    text: 'Design workflows that connect AI tools, APIs, webhooks, business rules and human checkpoints so repetitive work moves faster without losing control.',
+    text: 'Set up workflows that connect AI tools, APIs, webhooks, business rules and human checkpoints so repetitive work moves faster without getting sloppy.',
   },
   {
     number: '03',
     title: 'Orchestrate',
-    text: 'Coordinate specialised agents across planning, implementation, debugging, review and deployment while keeping shared context, constraints and ownership clear.',
+    text: 'Run specialised agents across planning, implementation, debugging, review and deployment while keeping the context, constraints and ownership clear.',
   },
   {
     number: '04',
     title: 'Evaluate',
-    text: 'Define acceptance criteria, test critical paths, reproduce failures and enforce quality gates before pull requests, handoffs or production releases.',
+    text: 'Set the acceptance bar, test critical paths, reproduce failures and check the work before it becomes a handoff, pull request or production release.',
   },
 ];
 
@@ -170,11 +170,11 @@ function App() {
         <section className="hero" id="top" aria-labelledby="hero-title">
           <div className="hero-copy">
             <p className="eyebrow">AI product delivery · automation · agent systems</p>
-            <h1 id="hero-title">I build, orchestrate, evaluate and deploy AI systems that move work forward.</h1>
+            <h1 id="hero-title">I use AI to build, test and ship systems that make work move.</h1>
             <p className="hero-intro">
-              I’m <strong>Princewill Ejiogu</strong>, an AI product, automation and workflow specialist who uses agents,
-              integrations and structured quality control to turn requirements into reliable execution across software,
-              operations and delivery.
+              I’m <strong>Princewill Ejiogu</strong>, an AI product and automation specialist. I turn ideas,
+              requirements and rough workflows into working systems, then stay close to the testing and delivery so
+              the final result holds up.
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#work">
@@ -214,9 +214,10 @@ function App() {
         <section className="positioning section-shell" aria-labelledby="positioning-title">
           <div className="section-heading">
             <p className="eyebrow">Professional focus</p>
-            <h2 id="positioning-title">One operating model, multiple AI-facing roles.</h2>
+            <h2 id="positioning-title">One way of working, several roles it fits.</h2>
             <p>
-              My work sits at the intersection of implementation, automation, agent coordination and quality control. That makes this portfolio useful across roles that need more than prompting — roles that need systems that actually ship.
+              I work across implementation, automation, agent coordination and QA. The pattern is usually the same:
+              use AI to move faster, check the work properly and ship something people can rely on.
             </p>
           </div>
           <div className="role-grid" aria-label="Role alignment">
@@ -234,7 +235,7 @@ function App() {
         <section className="principles section-shell" id="capabilities" aria-labelledby="principles-title">
           <div className="section-heading compact">
             <p className="eyebrow">Capability pillars</p>
-            <h2 id="principles-title">From requirements to release, this is where I create leverage.</h2>
+            <h2 id="principles-title">From requirements to release, this is the part I handle well.</h2>
           </div>
           <div className="principle-grid principle-grid-four">
             {capabilityPillars.map((item) => (
@@ -250,9 +251,10 @@ function App() {
         <section className="agent-systems section-shell" id="agents" aria-labelledby="agents-title">
           <div className="section-heading">
             <p className="eyebrow">Agent systems</p>
-            <h2 id="agents-title">Extensive hands-on experience deploying and operating AI agents with real tools.</h2>
+            <h2 id="agents-title">Hands-on experience running AI agents with real tools.</h2>
             <p>
-              I work with practical agent toolchains — including OpenClaw and Hermes Agent — to run multi-step execution, structured tool use, messaging workflows, browser operations and controlled autonomous delivery.
+              I use agent toolchains like OpenClaw and Hermes Agent to handle multi-step tasks, tool use, messaging
+              workflows, browser tasks and carefully controlled autonomous runs.
             </p>
           </div>
           <div className="platform-grid">
@@ -278,9 +280,10 @@ function App() {
           <div className="tool-note" aria-labelledby="tooling-title">
             <div className="tool-note-heading">
               <p className="eyebrow">Extended tooling experience</p>
-              <h3 id="tooling-title">The wider stack behind reliable delivery.</h3>
+              <h3 id="tooling-title">The wider stack behind the work.</h3>
               <p>
-                Beyond the core agent platforms, I also work fluently across the coding surfaces, protocols and release layers that keep AI-assisted execution practical.
+                Beyond the core agent platforms, I also work across the coding tools, protocols and release layers that
+                make AI-assisted execution usable in real delivery work.
               </p>
             </div>
             <div className="experience-grid" aria-label="Additional tooling experience">
@@ -315,9 +318,11 @@ function App() {
         <section className="work section-shell" id="work" aria-labelledby="work-title">
           <div className="section-heading">
             <p className="eyebrow">Selected work</p>
-            <h2 id="work-title">Evidence of how I use AI in product, automation and delivery work.</h2>
+            <h2 id="work-title">A few examples of how I use AI in product and delivery work.</h2>
             <p>
-              These examples span product engineering, workflow automation, conversational systems, customer journeys and release control. The consistent pattern is simple: define the work clearly, use AI to accelerate it and keep quality gates strong.
+              These examples cover product engineering, workflow automation, conversational systems, customer journeys
+              and release control. The thread running through them is simple: define the work clearly, use AI where it
+              helps and keep the quality bar high.
             </p>
           </div>
           <div className="case-list">
@@ -352,7 +357,7 @@ function App() {
         <section className="method section-shell" id="method" aria-labelledby="method-title">
           <div className="section-heading compact">
             <p className="eyebrow">Working method</p>
-            <h2 id="method-title">A repeatable system for AI-assisted delivery.</h2>
+            <h2 id="method-title">A repeatable way of working with AI.</h2>
           </div>
           <ol className="method-list">
             {method.map(([title, text], index) => (
@@ -370,7 +375,7 @@ function App() {
         <section className="capabilities section-shell" aria-labelledby="capabilities-title">
           <div className="capability-intro">
             <p className="eyebrow">What I bring</p>
-            <h2 id="capabilities-title">A bridge between AI capability and dependable delivery.</h2>
+            <h2 id="capabilities-title">I help teams turn AI capability into work they can trust.</h2>
           </div>
           <div className="capability-columns">
             <div>
@@ -379,13 +384,13 @@ function App() {
                 <li>Product requirements and feature scoping</li>
                 <li>Frontend and backend workflow delivery</li>
                 <li>API, database and integration-aware execution</li>
-                <li>Deployment preparation and production discipline</li>
+                <li>Deployment prep and production discipline</li>
               </ul>
             </div>
             <div>
               <h3>Automation</h3>
               <ul>
-                <li>n8n and structured workflow design</li>
+                <li>n8n and workflow design</li>
                 <li>Webhooks, tool calling and system orchestration</li>
                 <li>Parallel agent task coordination</li>
                 <li>Context management and approval gates</li>
@@ -394,7 +399,7 @@ function App() {
             <div>
               <h3>Quality control</h3>
               <ul>
-                <li>Acceptance criteria and test-scenario design</li>
+                <li>Acceptance criteria and test scenario design</li>
                 <li>Agent output review and defect reproduction</li>
                 <li>Critical-path validation before release</li>
                 <li>Human oversight for consequential actions</li>
@@ -405,7 +410,7 @@ function App() {
 
         <section className="contact section-shell" id="contact" aria-labelledby="contact-title">
           <p className="eyebrow">Ready for the next build</p>
-          <h2 id="contact-title">If you need someone who can use AI to build, automate, evaluate and ship real work, let’s talk.</h2>
+          <h2 id="contact-title">If you need someone who can use AI to build, automate, test and ship real work, let’s talk.</h2>
           <a className="button button-light" href="mailto:rextechng@gmail.com">
             Start a conversation
             <svg className="button-arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none">
@@ -413,7 +418,7 @@ function App() {
             </svg>
           </a>
           <p className="contact-note">
-            Every workflow I design is grounded in human review, clear ownership, least-necessary access and careful release discipline.
+            I keep the human checks in place, stay clear about ownership and treat release work with the care it needs.
           </p>
         </section>
       </main>
